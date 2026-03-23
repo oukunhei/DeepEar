@@ -19,7 +19,7 @@ class ModelRouter:
     """
     
     def __init__(self):
-        # 默认从环境变量读取
+        # 默认从环境变量读取  
         self.reasoning_provider = os.getenv("REASONING_MODEL_PROVIDER", os.getenv("LLM_PROVIDER", "openai"))
         self.reasoning_id = os.getenv("REASONING_MODEL_ID", os.getenv("LLM_MODEL", "gpt-4o"))
         self.reasoning_host = os.getenv("REASONING_MODEL_HOST", os.getenv("LLM_HOST"))
@@ -29,7 +29,7 @@ class ModelRouter:
         self.tool_host = os.getenv("TOOL_MODEL_HOST", self.reasoning_host)
         
         self._reasoning_model = None
-        self._tool_model = None
+        self._tool_model = None 
         
         logger.info(f"🤖 ModelRouter initialized: Reasoning={self.reasoning_id} ({self.reasoning_host or 'default'}), Tool={self.tool_id} ({self.tool_host or 'default'})")
 

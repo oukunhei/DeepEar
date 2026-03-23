@@ -12,10 +12,12 @@ from agents.trend_agent import TrendAgent
 from agents.fin_agent import FinAgent
 from agents.report_agent import ReportAgent
 from agents.intent_agent import IntentAgent
+from agents.claim_splitter_agent import ClaimSplitterAgent
 
 __all__ = [
     "TrendAgent",
     "FinAgent",
     "ReportAgent",
     "IntentAgent",
+    "ClaimSplitterAgent",
 ]

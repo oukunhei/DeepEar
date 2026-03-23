@@ -14,6 +14,10 @@ def get_model(model_provider: str, model_id: str, **kwargs):
         model_id: The specific model ID (e.g., "gpt-4o", "llama3", "deepseek-chat")
         **kwargs: Additional arguments for the model constructor
     """
+    # Normalize common malformed env inputs like: "'dashscope' # options: ..."
+    normalized_provider = str(model_provider).split("#", 1)[0].strip().strip("\"'")
+    model_provider = normalized_provider
+
     if model_provider == "openai":
         return OpenAIChat(id=model_id, **kwargs)
     
@@ -110,5 +114,8 @@ def get_model(model_provider: str, model_id: str, **kwargs):
         )
     
     else:
-        raise ValueError(f"Unknown model provider: {model_provider}")
+        allowed = "openai, ollama, deepseek, dashscope, openrouter, zai, ust"
+        raise ValueError(
+            f"Unknown model provider: {model_provider!r}. Allowed providers: {allowed}"
+        )
 

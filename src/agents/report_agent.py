@@ -1,5 +1,5 @@
 import hashlib
-import json
+import json 
 import textwrap
 import time
 from datetime import datetime, timedelta
@@ -16,13 +16,13 @@ from utils.json_utils import extract_json
 from utils.stock_tools import StockTools
 import re
 from schema.models import InvestmentSignal, InvestmentReport, TransmissionNode, ClusterContext, ForecastResult
-from agents.forecast_agent import ForecastAgent
+from agents.forecast_agent import ForecastAgent 
 from prompts.report_agent import (
     get_report_planner_base_instructions,
     get_report_writer_base_instructions,
     get_report_editor_base_instructions,
     format_signal_for_report,
-    get_cluster_planner_instructions,
+    get_cluster_planner_instructions, 
     get_report_planner_instructions,
     get_report_writer_instructions,
     get_report_editor_instructions,

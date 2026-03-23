@@ -1,0 +1,98 @@
+{
+  "signal_title": "印巴签署矿产协议，资源股迎催化",
+  "total_claims": 10,
+  "evaluated_claims": 2,
+  "threshold": 0.5,
+  "scored_claims": [
+    {
+      "claim_id": 1,
+      "claim_text": "印度与巴西于 2026-02-22 签署了矿产合作协议",
+      "claim_type": "fact",
+      "verifiable": true,
+      "consistency_score": 0.9116,
+      "is_hallucinated": false,
+      "evidence_used": "[观点 1] 印度与巴西于 2026-02-22 签署了矿产合作协议\n  来源 1：印巴签署矿产协议，资源股迎催化\n  链接：https://www.zaobao.com.sg/news/world/story20260221-8608730\n  摘要：印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报\n\n  来源 2：美施压印俄关系重组，印度概念股承压\n  链接：https://user.guancha.cn/main/content?id=1527535\n  摘要：编译 | 美国以“彻底脱钩”极限施压，印俄关系还能走多远？_风闻\n\n  来源 3：银行业资产稳健扩张，大型行增速超预期\n  链接：https://pic.bankofchina.com/bocappd/rareport/202509/P020250925350531231756.pdf\n  摘要：研究 院\n\n# 全球银行业展望报 告\n\n要点 \n\nA\n\n202 5 年第 4 季度 （总第 64 期） 报告日期 ：202 5 年 9 月 25 日\n\n中国银行研究院 \n\n全球银行业 研究 课题组 \n\n组 长："
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "该协议标志着资源领域地缘合作深化",
+      "claim_type": "inference",
+      "verifiable": false,
+      "consistency_score": null,
+      "is_hallucinated": null,
+      "evidence_used": ""
+    },
+    {
+      "claim_id": 3,
+      "claim_text": "资源板块（如紫金矿业、比亚迪）将获得情绪溢价",
+      "claim_type": "prediction",
+      "verifiable": false,
+      "consistency_score": null,
+      "is_hallucinated": null,
+      "evidence_used": ""
+    },
+    {
+      "claim_id": 4,
+      "claim_text": "资源板块短期（1-3个月）有20%-30%的补涨空间",
+      "claim_type": "prediction",
+      "verifiable": false,
+      "consistency_score": null,
+      "is_hallucinated": null,
+      "evidence_used": ""
+    },
+    {
+      "claim_id": 5,
+      "claim_text": "建议关注具备海外资源储备或核心矿产的龙头",
+      "claim_type": "recommendation",
+      "verifiable": false,
+      "consistency_score": null,
+      "is_hallucinated": null,
+      "evidence_used": ""
+    },
+    {
+      "claim_id": 6,
+      "claim_text": "该协议直接利好全球资源供应链安全",
+      "claim_type": "inference",
+      "verifiable": false,
+      "consistency_score": null,
+      "is_hallucinated": null,
+      "evidence_used": ""
+    },
+    {
+      "claim_id": 7,
+      "claim_text": "紫金矿业（601899）作为全球铜金龙头，海外资产占比高",
+      "claim_type": "fact",
+      "verifiable": true,
+      "consistency_score": 0.7887,
+      "is_hallucinated": false,
+      "evidence_used": "[观点 7] 紫金矿业（601899）作为全球铜金龙头，海外资产占比高\n  来源 1：中海油股息低估值双驱动，技术位临近52周顶\n  链接：https://xueqiu.com/5001542130/363596321\n  摘要：#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu\n\n  来源 2：印巴签署矿产协议，资源股迎催化\n  链接：https://www.zaobao.com.sg/news/world/story20260221-8608"
+    },
+    {
+      "claim_id": 8,
+      "claim_text": "紫金矿业直接受益于供应稳定性提升",
+      "claim_type": "inference",
+      "verifiable": false,
+      "consistency_score": null,
+      "is_hallucinated": null,
+      "evidence_used": ""
+    },
+    {
+      "claim_id": 9,
+      "claim_text": "比亚迪（002592）作为电池龙头，锂钴资源的安全储备至关重要",
+      "claim_type": "inference",
+      "verifiable": false,
+      "consistency_score": null,
+      "is_hallucinated": null,
+      "evidence_used": ""
+    },
+    {
+      "claim_id": 10,
+      "claim_text": "上游资源定价将因‘供应安全’逻辑重估",
+      "claim_type": "prediction",
+      "verifiable": false,
+      "consistency_score": null,
+      "is_hallucinated": null,
+      "evidence_used": ""
+    }
+  ]
+}

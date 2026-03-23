@@ -91,6 +91,60 @@ class ForecastResult(BaseModel):
     rationale: str = Field(default="", description="预测调整理由及逻辑说明")
     timestamp: str = Field(default_factory=lambda: datetime.now().strftime("%Y-%m-%d %H:%M:%S"), description="生成时间")
 
+class AnalysisClaim(BaseModel):
+    claim_id: int = Field(..., description="观点序号（从 1 开始）")
+    claim_text: str = Field(..., description="原子化的单条观点陈述（一句话）")
+    claim_type: str = Field(..., description="观点类型: fact（事实陈述）/ inference（推断）/ prediction（预测）/ recommendation（投资建议）")
+    source_refs: List[int] = Field(default_factory=list, description="该观点所参考的来源编号列表（对应新闻来源序号，从 1 开始；空列表代表无来源支撑）")
+    verifiable: bool = Field(..., description="该观点是否可与新闻来源进行核对（True=可溯源核查，False=纯推断/预测无法直接核查）")
+
+class ClaimSplitResult(BaseModel):
+    signal_title: str = Field(..., description="信号标题")
+    total_claims: int = Field(..., description="切割出的观点总数")
+    claims: List[AnalysisClaim] = Field(..., description="所有原子化观点列表")
+
+class EvidenceDoc(BaseModel):
+    title: str = Field(default="", description="新闻标题")
+    content_preview: str = Field(default="", description="正文前 300 字")
+    source: str = Field(default="", description="来源平台")
+    publish_time: str = Field(default="", description="发布时间")
+    url: str = Field(default="", description="原文链接")
+
+
+class ClaimEvidence(BaseModel):
+    claim_id: int = Field(..., description="对应 AnalysisClaim 的 claim_id")
+    claim_text: str = Field(..., description="原子观点文本")
+    claim_type: str = Field(default="inference", description="观点类型")
+    verifiable: bool = Field(default=False, description="是否可溯源核查")
+    evidence_docs: List[EvidenceDoc] = Field(default_factory=list, description="检索到的相关新闻列表")
+    evidence_text: str = Field(default="", description="格式化的纯文本形式证据，供后续 LLM 直接消费")
+
+
+class ClaimEvidenceResult(BaseModel):
+    signal_title: str = Field(..., description="信号标题")
+    total_claims: int = Field(..., description="观点总数")
+    top_k: int = Field(default=3, description="每条观点检索的来源数量")
+    claim_evidences: List[ClaimEvidence] = Field(..., description="每条观点及其对应的新闻来源")
+
+
+class ClaimHallucinationScore(BaseModel):
+    claim_id: int = Field(..., description="对应 AnalysisClaim 的 claim_id")
+    claim_text: str = Field(..., description="原子观点文本")
+    claim_type: str = Field(default="inference", description="观点类型")
+    verifiable: bool = Field(default=False, description="是否可溯源核查")
+    consistency_score: Optional[float] = Field(default=None, description="一致性分数 (0~1，越高越一致；None 表示无法评测)")
+    is_hallucinated: Optional[bool] = Field(default=None, description="是否疑似幻觉 (score < threshold 为 True；None 表示跳过)")
+    evidence_used: str = Field(default="", description="用于评测的证据文本摘要")
+
+
+class HallucinationResult(BaseModel):
+    signal_title: str = Field(..., description="信号标题")
+    total_claims: int = Field(..., description="观点总数")
+    evaluated_claims: int = Field(..., description="实际参与评测的观点数（verifiable=True 且有证据）")
+    threshold: float = Field(default=0.5, description="判定幻觉的一致性分数阈值")
+    scored_claims: List[ClaimHallucinationScore] = Field(..., description="每条观点的幻觉评测结果")
+
+
 class InvestmentReport(BaseModel):
     overall_sentiment: str = Field(..., description="整体市场情绪评价")
     market_entropy: float = Field(..., description="市场分歧度 (0-1, 1代表极高分歧)")

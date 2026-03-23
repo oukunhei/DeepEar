@@ -184,9 +184,9 @@ class LocalNewsSearch(HybridSearcher):
         """从数据库加载最近 N 天的新闻构建索引"""
         try:
             # 假设 db_manager 有 execute_query
-            query = f"SELECT title, content, publish_time, source FROM daily_news ORDER BY publish_time DESC LIMIT ?"
+            query = f"SELECT title, content, publish_time, source, url FROM daily_news ORDER BY publish_time DESC LIMIT ?"
             results = self.db.execute_query(query, (limit,))
-            
+
             data = []
             for row in results:
                 # 转换 Row 为 Dict
@@ -194,10 +194,11 @@ class LocalNewsSearch(HybridSearcher):
                     item = dict(row)
                 else:
                     item = {
-                        "title": row[0], 
-                        "content": row[1], 
+                        "title": row[0],
+                        "content": row[1],
                         "publish_time": row[2],
-                        "source": row[3]
+                        "source": row[3],
+                        "url": row[4],
                     }
                 data.append(item)
             

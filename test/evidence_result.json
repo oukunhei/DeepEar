@@ -1,0 +1,307 @@
+{
+  "signal_title": "印巴签署矿产协议，资源股迎催化",
+  "total_claims": 10,
+  "top_k": 3,
+  "claim_evidences": [
+    {
+      "claim_id": 1,
+      "claim_text": "印度与巴西于 2026-02-22 签署了矿产合作协议",
+      "claim_type": "fact",
+      "verifiable": true,
+      "evidence_docs": [
+        {
+          "title": "印巴签署矿产协议，资源股迎催化",
+          "content_preview": "印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报",
+          "source": "www.zaobao.com.sg",
+          "publish_time": "",
+          "url": "https://www.zaobao.com.sg/news/world/story20260221-8608730"
+        },
+        {
+          "title": "美施压印俄关系重组，印度概念股承压",
+          "content_preview": "编译 | 美国以“彻底脱钩”极限施压，印俄关系还能走多远？_风闻",
+          "source": "user.guancha.cn",
+          "publish_time": "",
+          "url": "https://user.guancha.cn/main/content?id=1527535"
+        },
+        {
+          "title": "银行业资产稳健扩张，大型行增速超预期",
+          "content_preview": "研究 院\n\n# 全球银行业展望报 告\n\n要点 \n\nA\n\n202 5 年第 4 季度 （总第 64 期） 报告日期 ：202 5 年 9 月 25 日\n\n中国银行研究院 \n\n全球银行业 研究 课题组 \n\n组 长： 陈卫东 \n\n副组长： 王家强 \n\n成 员： 邵 科\n\n武 岩\n\n叶怀斌 \n\n杜 阳\n\n李一帆 \n\n马天娇 \n\n李 彧（香港） \n\n李金良 （悉尼） \n\n李 威（东京） \n\n镐 鑫（伦敦） \n\n马浦林（纽约） \n\n曾炎鑫（巴西） \n\n吴婷婷（新加坡） \n\n童一玲（新加坡） \n\n联系人：邵科 \n\n电 话： 010 -66594540 \n\n邮 件： shaoke @bank -of -chi",
+          "source": "pic.bankofchina.com",
+          "publish_time": "",
+          "url": "https://pic.bankofchina.com/bocappd/rareport/202509/P020250925350531231756.pdf"
+        }
+      ],
+      "evidence_text": "[观点 1] 印度与巴西于 2026-02-22 签署了矿产合作协议\n  来源 1：印巴签署矿产协议，资源股迎催化\n  链接：https://www.zaobao.com.sg/news/world/story20260221-8608730\n  摘要：印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报\n\n  来源 2：美施压印俄关系重组，印度概念股承压\n  链接：https://user.guancha.cn/main/content?id=1527535\n  摘要：编译 | 美国以“彻底脱钩”极限施压，印俄关系还能走多远？_风闻\n\n  来源 3：银行业资产稳健扩张，大型行增速超预期\n  链接：https://pic.bankofchina.com/bocappd/rareport/202509/P020250925350531231756.pdf\n  摘要：研究 院\n\n# 全球银行业展望报 告\n\n要点 \n\nA\n\n202 5 年第 4 季度 （总第 64 期） 报告日期 ：202 5 年 9 月 25 日\n\n中国银行研究院 \n\n全球银行业 研究 课题组 \n\n组 长： 陈卫东 \n\n副组长： 王家强 \n\n成 员： 邵 科\n\n武 岩\n\n叶怀斌 \n\n杜 阳\n\n李一帆 \n\n马天娇 \n\n李 彧（香港） \n\n李金良 （悉尼） \n\n李 威（东京） \n\n镐 鑫（伦敦） \n\n马浦林（纽约） \n\n曾炎鑫（巴西） \n\n吴婷婷（新加坡） \n\n童一玲（新加坡） \n\n联系人：邵科 \n\n电 话： 010 -66594540 \n\n邮 件： shaoke @bank -of -chi\n"
+    },
+    {
+      "claim_id": 2,
+      "claim_text": "该协议标志着资源领域地缘合作深化",
+      "claim_type": "inference",
+      "verifiable": false,
+      "evidence_docs": [
+        {
+          "title": "印巴签署矿产协议，资源股迎催化",
+          "content_preview": "印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报",
+          "source": "www.zaobao.com.sg",
+          "publish_time": "",
+          "url": "https://www.zaobao.com.sg/news/world/story20260221-8608730"
+        },
+        {
+          "title": "伊朗石油合作预期升温，油服炼化股受关注",
+          "content_preview": "港股概念追踪 | 中东局势再度升温!WTI原油大涨3% 后市油价如何表现?(附概念股)_个股资讯_市场_中金在线",
+          "source": "www.baidu.com",
+          "publish_time": "",
+          "url": "http://www.baidu.com/link?url=de_1Zy0YkfbSOwq3Cnqp-Z0LYps0Bha41aLg8Mdk1NGKSEsCJAEjfDewj4XPDMhhW6exTzQtzsyEJtyCF4TLDTHlgmi3eWo9nSZQxaeqLtO"
+        },
+        {
+          "title": "Anthropic 380B估值获30B融资，英伟达微软核心受益",
+          "content_preview": "Microsoft, NVIDIA and Anthropic announce strategic partnerships - The Official Microsoft Blog",
+          "source": "blogs.microsoft.com",
+          "publish_time": "",
+          "url": "https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/"
+        }
+      ],
+      "evidence_text": "[观点 2] 该协议标志着资源领域地缘合作深化\n  来源 1：印巴签署矿产协议，资源股迎催化\n  链接：https://www.zaobao.com.sg/news/world/story20260221-8608730\n  摘要：印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报\n\n  来源 2：伊朗石油合作预期升温，油服炼化股受关注\n  链接：http://www.baidu.com/link?url=de_1Zy0YkfbSOwq3Cnqp-Z0LYps0Bha41aLg8Mdk1NGKSEsCJAEjfDewj4XPDMhhW6exTzQtzsyEJtyCF4TLDTHlgmi3eWo9nSZQxaeqLtO\n  摘要：港股概念追踪 | 中东局势再度升温!WTI原油大涨3% 后市油价如何表现?(附概念股)_个股资讯_市场_中金在线\n\n  来源 3：Anthropic 380B估值获30B融资，英伟达微软核心受益\n  链接：https://blogs.microsoft.com/blog/2025/11/18/microsoft-nvidia-and-anthropic-announce-strategic-partnerships/\n  摘要：Microsoft, NVIDIA and Anthropic announce strategic partnerships - The Official Microsoft Blog\n"
+    },
+    {
+      "claim_id": 3,
+      "claim_text": "资源板块（如紫金矿业、比亚迪）将获得情绪溢价",
+      "claim_type": "prediction",
+      "verifiable": false,
+      "evidence_docs": [
+        {
+          "title": "阿曼油轮遭袭，航运油运板块短期风险重估",
+          "content_preview": "地缘风险影响加剧 油运价格或将上行|上海证券报",
+          "source": "paper.cnstock.com",
+          "publish_time": "",
+          "url": "https://paper.cnstock.com/html/2025-06/19/content_2082821.htm"
+        },
+        {
+          "title": "英伟达Grace Blackwell营收占比达66%",
+          "content_preview": "在投资者持续担心企业的人工智能（AI）领域超高投入难以为继之际，AI芯片龙头英伟达送来惊喜：上一财季营收加快增长，增速重回60%以上，和数据中心的收入均创单季新高，体现AI基础设施需求持续强劲，本财季的营收料将保持60%以上的增速，再度超出华尔街预期。\n\n英伟达CEO黄仁勋在财报公告中表示，公司最新一代Blackwell架构的芯片“销量远超预期，云端GPU已售罄”，“训练和推理的计算需求持续加速增长，均呈指数级增长。我们已进入AI的良性循环。” 他在业绩电话会上再次反驳AI泡沫论，称关于AI泡沫的说法很多，“从我们的角度看截然不同。”\n\n评论称，云GPU售罄通常是黄仁勋用来表明其芯片买家和用户",
+          "source": "wallstreetcn.com",
+          "publish_time": "",
+          "url": "https://wallstreetcn.com/articles/3759751"
+        },
+        {
+          "title": "国投白银LOF复牌暴跌，溢价风险释放",
+          "content_preview": "国投白银LOF复牌上演反转，盘中涨超8%|溢价|跌停|白银市|投资者|伦敦银期货_新浪财经_新浪新闻",
+          "source": "k.sina.cn",
+          "publish_time": "",
+          "url": "https://k.sina.cn/article_7095179294_v1a6e7d81e06802gs7u.html"
+        }
+      ],
+      "evidence_text": "[观点 3] 资源板块（如紫金矿业、比亚迪）将获得情绪溢价\n  来源 1：阿曼油轮遭袭，航运油运板块短期风险重估\n  链接：https://paper.cnstock.com/html/2025-06/19/content_2082821.htm\n  摘要：地缘风险影响加剧 油运价格或将上行|上海证券报\n\n  来源 2：英伟达Grace Blackwell营收占比达66%\n  链接：https://wallstreetcn.com/articles/3759751\n  摘要：在投资者持续担心企业的人工智能（AI）领域超高投入难以为继之际，AI芯片龙头英伟达送来惊喜：上一财季营收加快增长，增速重回60%以上，和数据中心的收入均创单季新高，体现AI基础设施需求持续强劲，本财季的营收料将保持60%以上的增速，再度超出华尔街预期。\n\n英伟达CEO黄仁勋在财报公告中表示，公司最新一代Blackwell架构的芯片“销量远超预期，云端GPU已售罄”，“训练和推理的计算需求持续加速增长，均呈指数级增长。我们已进入AI的良性循环。” 他在业绩电话会上再次反驳AI泡沫论，称关于AI泡沫的说法很多，“从我们的角度看截然不同。”\n\n评论称，云GPU售罄通常是黄仁勋用来表明其芯片买家和用户\n\n  来源 3：国投白银LOF复牌暴跌，溢价风险释放\n  链接：https://k.sina.cn/article_7095179294_v1a6e7d81e06802gs7u.html\n  摘要：国投白银LOF复牌上演反转，盘中涨超8%|溢价|跌停|白银市|投资者|伦敦银期货_新浪财经_新浪新闻\n"
+    },
+    {
+      "claim_id": 4,
+      "claim_text": "资源板块短期（1-3个月）有20%-30%的补涨空间",
+      "claim_type": "prediction",
+      "verifiable": false,
+      "evidence_docs": [
+        {
+          "title": "英伟达Grace Blackwell营收占比达66%",
+          "content_preview": "在投资者持续担心企业的人工智能（AI）领域超高投入难以为继之际，AI芯片龙头英伟达送来惊喜：上一财季营收加快增长，增速重回60%以上，和数据中心的收入均创单季新高，体现AI基础设施需求持续强劲，本财季的营收料将保持60%以上的增速，再度超出华尔街预期。\n\n英伟达CEO黄仁勋在财报公告中表示，公司最新一代Blackwell架构的芯片“销量远超预期，云端GPU已售罄”，“训练和推理的计算需求持续加速增长，均呈指数级增长。我们已进入AI的良性循环。” 他在业绩电话会上再次反驳AI泡沫论，称关于AI泡沫的说法很多，“从我们的角度看截然不同。”\n\n评论称，云GPU售罄通常是黄仁勋用来表明其芯片买家和用户",
+          "source": "wallstreetcn.com",
+          "publish_time": "",
+          "url": "https://wallstreetcn.com/articles/3759751"
+        },
+        {
+          "title": "中海油股息低估值双驱动，技术位临近52周顶",
+          "content_preview": "#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu",
+          "source": "xueqiu.com",
+          "publish_time": "",
+          "url": "https://xueqiu.com/5001542130/363596321"
+        },
+        {
+          "title": "银行业资产稳健扩张，大型行增速超预期",
+          "content_preview": "研究 院\n\n# 全球银行业展望报 告\n\n要点 \n\nA\n\n202 5 年第 4 季度 （总第 64 期） 报告日期 ：202 5 年 9 月 25 日\n\n中国银行研究院 \n\n全球银行业 研究 课题组 \n\n组 长： 陈卫东 \n\n副组长： 王家强 \n\n成 员： 邵 科\n\n武 岩\n\n叶怀斌 \n\n杜 阳\n\n李一帆 \n\n马天娇 \n\n李 彧（香港） \n\n李金良 （悉尼） \n\n李 威（东京） \n\n镐 鑫（伦敦） \n\n马浦林（纽约） \n\n曾炎鑫（巴西） \n\n吴婷婷（新加坡） \n\n童一玲（新加坡） \n\n联系人：邵科 \n\n电 话： 010 -66594540 \n\n邮 件： shaoke @bank -of -chi",
+          "source": "pic.bankofchina.com",
+          "publish_time": "",
+          "url": "https://pic.bankofchina.com/bocappd/rareport/202509/P020250925350531231756.pdf"
+        }
+      ],
+      "evidence_text": "[观点 4] 资源板块短期（1-3个月）有20%-30%的补涨空间\n  来源 1：英伟达Grace Blackwell营收占比达66%\n  链接：https://wallstreetcn.com/articles/3759751\n  摘要：在投资者持续担心企业的人工智能（AI）领域超高投入难以为继之际，AI芯片龙头英伟达送来惊喜：上一财季营收加快增长，增速重回60%以上，和数据中心的收入均创单季新高，体现AI基础设施需求持续强劲，本财季的营收料将保持60%以上的增速，再度超出华尔街预期。\n\n英伟达CEO黄仁勋在财报公告中表示，公司最新一代Blackwell架构的芯片“销量远超预期，云端GPU已售罄”，“训练和推理的计算需求持续加速增长，均呈指数级增长。我们已进入AI的良性循环。” 他在业绩电话会上再次反驳AI泡沫论，称关于AI泡沫的说法很多，“从我们的角度看截然不同。”\n\n评论称，云GPU售罄通常是黄仁勋用来表明其芯片买家和用户\n\n  来源 2：中海油股息低估值双驱动，技术位临近52周顶\n  链接：https://xueqiu.com/5001542130/363596321\n  摘要：#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu\n\n  来源 3：银行业资产稳健扩张，大型行增速超预期\n  链接：https://pic.bankofchina.com/bocappd/rareport/202509/P020250925350531231756.pdf\n  摘要：研究 院\n\n# 全球银行业展望报 告\n\n要点 \n\nA\n\n202 5 年第 4 季度 （总第 64 期） 报告日期 ：202 5 年 9 月 25 日\n\n中国银行研究院 \n\n全球银行业 研究 课题组 \n\n组 长： 陈卫东 \n\n副组长： 王家强 \n\n成 员： 邵 科\n\n武 岩\n\n叶怀斌 \n\n杜 阳\n\n李一帆 \n\n马天娇 \n\n李 彧（香港） \n\n李金良 （悉尼） \n\n李 威（东京） \n\n镐 鑫（伦敦） \n\n马浦林（纽约） \n\n曾炎鑫（巴西） \n\n吴婷婷（新加坡） \n\n童一玲（新加坡） \n\n联系人：邵科 \n\n电 话： 010 -66594540 \n\n邮 件： shaoke @bank -of -chi\n"
+    },
+    {
+      "claim_id": 5,
+      "claim_text": "建议关注具备海外资源储备或核心矿产的龙头",
+      "claim_type": "recommendation",
+      "verifiable": false,
+      "evidence_docs": [
+        {
+          "title": "印巴签署矿产协议，资源股迎催化",
+          "content_preview": "印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报",
+          "source": "www.zaobao.com.sg",
+          "publish_time": "",
+          "url": "https://www.zaobao.com.sg/news/world/story20260221-8608730"
+        },
+        {
+          "title": "阿曼油轮遭袭，航运油运板块短期风险重估",
+          "content_preview": "地缘风险影响加剧 油运价格或将上行|上海证券报",
+          "source": "paper.cnstock.com",
+          "publish_time": "",
+          "url": "https://paper.cnstock.com/html/2025-06/19/content_2082821.htm"
+        },
+        {
+          "title": "伊朗石油合作预期升温，油服炼化股受关注",
+          "content_preview": "港股概念追踪 | 中东局势再度升温!WTI原油大涨3% 后市油价如何表现?(附概念股)_个股资讯_市场_中金在线",
+          "source": "www.baidu.com",
+          "publish_time": "",
+          "url": "http://www.baidu.com/link?url=de_1Zy0YkfbSOwq3Cnqp-Z0LYps0Bha41aLg8Mdk1NGKSEsCJAEjfDewj4XPDMhhW6exTzQtzsyEJtyCF4TLDTHlgmi3eWo9nSZQxaeqLtO"
+        }
+      ],
+      "evidence_text": "[观点 5] 建议关注具备海外资源储备或核心矿产的龙头\n  来源 1：印巴签署矿产协议，资源股迎催化\n  链接：https://www.zaobao.com.sg/news/world/story20260221-8608730\n  摘要：印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报\n\n  来源 2：阿曼油轮遭袭，航运油运板块短期风险重估\n  链接：https://paper.cnstock.com/html/2025-06/19/content_2082821.htm\n  摘要：地缘风险影响加剧 油运价格或将上行|上海证券报\n\n  来源 3：伊朗石油合作预期升温，油服炼化股受关注\n  链接：http://www.baidu.com/link?url=de_1Zy0YkfbSOwq3Cnqp-Z0LYps0Bha41aLg8Mdk1NGKSEsCJAEjfDewj4XPDMhhW6exTzQtzsyEJtyCF4TLDTHlgmi3eWo9nSZQxaeqLtO\n  摘要：港股概念追踪 | 中东局势再度升温!WTI原油大涨3% 后市油价如何表现?(附概念股)_个股资讯_市场_中金在线\n"
+    },
+    {
+      "claim_id": 6,
+      "claim_text": "该协议直接利好全球资源供应链安全",
+      "claim_type": "inference",
+      "verifiable": false,
+      "evidence_docs": [
+        {
+          "title": "印巴签署矿产协议，资源股迎催化",
+          "content_preview": "印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报",
+          "source": "www.zaobao.com.sg",
+          "publish_time": "",
+          "url": "https://www.zaobao.com.sg/news/world/story20260221-8608730"
+        },
+        {
+          "title": "美PMI低于预期，制造业承压",
+          "content_preview": "已阻断\n\n很抱歉，由于您访问的URL有可能对网站造成安全威胁，您的访问被阻断\n\n如果您是正常访问，请联系该业务系统管理员加白或其他方法处理\n\n您的请求ID是： 781bad7217729077232762950e00a9\n\n\n请从以下角度进行分析:\n1. 核心逻辑和传导链条\n2. 市场情绪和定价状态\n3. 价格预测和投资建议\n4. 风险提示",
+          "source": "www.zhitongcaijing.com",
+          "publish_time": "",
+          "url": "https://www.zhitongcaijing.com/content/detail/1325031.html"
+        },
+        {
+          "title": "中海油股息低估值双驱动，技术位临近52周顶",
+          "content_preview": "#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu",
+          "source": "xueqiu.com",
+          "publish_time": "",
+          "url": "https://xueqiu.com/5001542130/363596321"
+        }
+      ],
+      "evidence_text": "[观点 6] 该协议直接利好全球资源供应链安全\n  来源 1：印巴签署矿产协议，资源股迎催化\n  链接：https://www.zaobao.com.sg/news/world/story20260221-8608730\n  摘要：印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报\n\n  来源 2：美PMI低于预期，制造业承压\n  链接：https://www.zhitongcaijing.com/content/detail/1325031.html\n  摘要：已阻断\n\n很抱歉，由于您访问的URL有可能对网站造成安全威胁，您的访问被阻断\n\n如果您是正常访问，请联系该业务系统管理员加白或其他方法处理\n\n您的请求ID是： 781bad7217729077232762950e00a9\n\n\n请从以下角度进行分析:\n1. 核心逻辑和传导链条\n2. 市场情绪和定价状态\n3. 价格预测和投资建议\n4. 风险提示\n\n  来源 3：中海油股息低估值双驱动，技术位临近52周顶\n  链接：https://xueqiu.com/5001542130/363596321\n  摘要：#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu\n"
+    },
+    {
+      "claim_id": 7,
+      "claim_text": "紫金矿业（601899）作为全球铜金龙头，海外资产占比高",
+      "claim_type": "fact",
+      "verifiable": true,
+      "evidence_docs": [
+        {
+          "title": "中海油股息低估值双驱动，技术位临近52周顶",
+          "content_preview": "#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu",
+          "source": "xueqiu.com",
+          "publish_time": "",
+          "url": "https://xueqiu.com/5001542130/363596321"
+        },
+        {
+          "title": "印巴签署矿产协议，资源股迎催化",
+          "content_preview": "印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报",
+          "source": "www.zaobao.com.sg",
+          "publish_time": "",
+          "url": "https://www.zaobao.com.sg/news/world/story20260221-8608730"
+        },
+        {
+          "title": "银行业资产稳健扩张，大型行增速超预期",
+          "content_preview": "研究 院\n\n# 全球银行业展望报 告\n\n要点 \n\nA\n\n202 5 年第 4 季度 （总第 64 期） 报告日期 ：202 5 年 9 月 25 日\n\n中国银行研究院 \n\n全球银行业 研究 课题组 \n\n组 长： 陈卫东 \n\n副组长： 王家强 \n\n成 员： 邵 科\n\n武 岩\n\n叶怀斌 \n\n杜 阳\n\n李一帆 \n\n马天娇 \n\n李 彧（香港） \n\n李金良 （悉尼） \n\n李 威（东京） \n\n镐 鑫（伦敦） \n\n马浦林（纽约） \n\n曾炎鑫（巴西） \n\n吴婷婷（新加坡） \n\n童一玲（新加坡） \n\n联系人：邵科 \n\n电 话： 010 -66594540 \n\n邮 件： shaoke @bank -of -chi",
+          "source": "pic.bankofchina.com",
+          "publish_time": "",
+          "url": "https://pic.bankofchina.com/bocappd/rareport/202509/P020250925350531231756.pdf"
+        }
+      ],
+      "evidence_text": "[观点 7] 紫金矿业（601899）作为全球铜金龙头，海外资产占比高\n  来源 1：中海油股息低估值双驱动，技术位临近52周顶\n  链接：https://xueqiu.com/5001542130/363596321\n  摘要：#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu\n\n  来源 2：印巴签署矿产协议，资源股迎催化\n  链接：https://www.zaobao.com.sg/news/world/story20260221-8608730\n  摘要：印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报\n\n  来源 3：银行业资产稳健扩张，大型行增速超预期\n  链接：https://pic.bankofchina.com/bocappd/rareport/202509/P020250925350531231756.pdf\n  摘要：研究 院\n\n# 全球银行业展望报 告\n\n要点 \n\nA\n\n202 5 年第 4 季度 （总第 64 期） 报告日期 ：202 5 年 9 月 25 日\n\n中国银行研究院 \n\n全球银行业 研究 课题组 \n\n组 长： 陈卫东 \n\n副组长： 王家强 \n\n成 员： 邵 科\n\n武 岩\n\n叶怀斌 \n\n杜 阳\n\n李一帆 \n\n马天娇 \n\n李 彧（香港） \n\n李金良 （悉尼） \n\n李 威（东京） \n\n镐 鑫（伦敦） \n\n马浦林（纽约） \n\n曾炎鑫（巴西） \n\n吴婷婷（新加坡） \n\n童一玲（新加坡） \n\n联系人：邵科 \n\n电 话： 010 -66594540 \n\n邮 件： shaoke @bank -of -chi\n"
+    },
+    {
+      "claim_id": 8,
+      "claim_text": "紫金矿业直接受益于供应稳定性提升",
+      "claim_type": "inference",
+      "verifiable": false,
+      "evidence_docs": [
+        {
+          "title": "中海油股息低估值双驱动，技术位临近52周顶",
+          "content_preview": "#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu",
+          "source": "xueqiu.com",
+          "publish_time": "",
+          "url": "https://xueqiu.com/5001542130/363596321"
+        },
+        {
+          "title": "印巴签署矿产协议，资源股迎催化",
+          "content_preview": "印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报",
+          "source": "www.zaobao.com.sg",
+          "publish_time": "",
+          "url": "https://www.zaobao.com.sg/news/world/story20260221-8608730"
+        },
+        {
+          "title": "阿曼油轮遭袭，航运油运板块短期风险重估",
+          "content_preview": "地缘风险影响加剧 油运价格或将上行|上海证券报",
+          "source": "paper.cnstock.com",
+          "publish_time": "",
+          "url": "https://paper.cnstock.com/html/2025-06/19/content_2082821.htm"
+        }
+      ],
+      "evidence_text": "[观点 8] 紫金矿业直接受益于供应稳定性提升\n  来源 1：中海油股息低估值双驱动，技术位临近52周顶\n  链接：https://xueqiu.com/5001542130/363596321\n  摘要：#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu\n\n  来源 2：印巴签署矿产协议，资源股迎催化\n  链接：https://www.zaobao.com.sg/news/world/story20260221-8608730\n  摘要：印度与巴西签署矿业协议 力争五年内贸易额达200亿美元 | 联合早报\n\n  来源 3：阿曼油轮遭袭，航运油运板块短期风险重估\n  链接：https://paper.cnstock.com/html/2025-06/19/content_2082821.htm\n  摘要：地缘风险影响加剧 油运价格或将上行|上海证券报\n"
+    },
+    {
+      "claim_id": 9,
+      "claim_text": "比亚迪（002592）作为电池龙头，锂钴资源的安全储备至关重要",
+      "claim_type": "inference",
+      "verifiable": false,
+      "evidence_docs": [
+        {
+          "title": "美PMI低于预期，制造业承压",
+          "content_preview": "已阻断\n\n很抱歉，由于您访问的URL有可能对网站造成安全威胁，您的访问被阻断\n\n如果您是正常访问，请联系该业务系统管理员加白或其他方法处理\n\n您的请求ID是： 781bad7217729077232762950e00a9\n\n\n请从以下角度进行分析:\n1. 核心逻辑和传导链条\n2. 市场情绪和定价状态\n3. 价格预测和投资建议\n4. 风险提示",
+          "source": "www.zhitongcaijing.com",
+          "publish_time": "",
+          "url": "https://www.zhitongcaijing.com/content/detail/1325031.html"
+        },
+        {
+          "title": "英伟达Grace Blackwell营收占比达66%",
+          "content_preview": "在投资者持续担心企业的人工智能（AI）领域超高投入难以为继之际，AI芯片龙头英伟达送来惊喜：上一财季营收加快增长，增速重回60%以上，和数据中心的收入均创单季新高，体现AI基础设施需求持续强劲，本财季的营收料将保持60%以上的增速，再度超出华尔街预期。\n\n英伟达CEO黄仁勋在财报公告中表示，公司最新一代Blackwell架构的芯片“销量远超预期，云端GPU已售罄”，“训练和推理的计算需求持续加速增长，均呈指数级增长。我们已进入AI的良性循环。” 他在业绩电话会上再次反驳AI泡沫论，称关于AI泡沫的说法很多，“从我们的角度看截然不同。”\n\n评论称，云GPU售罄通常是黄仁勋用来表明其芯片买家和用户",
+          "source": "wallstreetcn.com",
+          "publish_time": "",
+          "url": "https://wallstreetcn.com/articles/3759751"
+        },
+        {
+          "title": "中海油股息低估值双驱动，技术位临近52周顶",
+          "content_preview": "#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu",
+          "source": "xueqiu.com",
+          "publish_time": "",
+          "url": "https://xueqiu.com/5001542130/363596321"
+        }
+      ],
+      "evidence_text": "[观点 9] 比亚迪（002592）作为电池龙头，锂钴资源的安全储备至关重要\n  来源 1：美PMI低于预期，制造业承压\n  链接：https://www.zhitongcaijing.com/content/detail/1325031.html\n  摘要：已阻断\n\n很抱歉，由于您访问的URL有可能对网站造成安全威胁，您的访问被阻断\n\n如果您是正常访问，请联系该业务系统管理员加白或其他方法处理\n\n您的请求ID是： 781bad7217729077232762950e00a9\n\n\n请从以下角度进行分析:\n1. 核心逻辑和传导链条\n2. 市场情绪和定价状态\n3. 价格预测和投资建议\n4. 风险提示\n\n  来源 2：英伟达Grace Blackwell营收占比达66%\n  链接：https://wallstreetcn.com/articles/3759751\n  摘要：在投资者持续担心企业的人工智能（AI）领域超高投入难以为继之际，AI芯片龙头英伟达送来惊喜：上一财季营收加快增长，增速重回60%以上，和数据中心的收入均创单季新高，体现AI基础设施需求持续强劲，本财季的营收料将保持60%以上的增速，再度超出华尔街预期。\n\n英伟达CEO黄仁勋在财报公告中表示，公司最新一代Blackwell架构的芯片“销量远超预期，云端GPU已售罄”，“训练和推理的计算需求持续加速增长，均呈指数级增长。我们已进入AI的良性循环。” 他在业绩电话会上再次反驳AI泡沫论，称关于AI泡沫的说法很多，“从我们的角度看截然不同。”\n\n评论称，云GPU售罄通常是黄仁勋用来表明其芯片买家和用户\n\n  来源 3：中海油股息低估值双驱动，技术位临近52周顶\n  链接：https://xueqiu.com/5001542130/363596321\n  摘要：#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu\n"
+    },
+    {
+      "claim_id": 10,
+      "claim_text": "上游资源定价将因‘供应安全’逻辑重估",
+      "claim_type": "prediction",
+      "verifiable": false,
+      "evidence_docs": [
+        {
+          "title": "阿曼油轮遭袭，航运油运板块短期风险重估",
+          "content_preview": "地缘风险影响加剧 油运价格或将上行|上海证券报",
+          "source": "paper.cnstock.com",
+          "publish_time": "",
+          "url": "https://paper.cnstock.com/html/2025-06/19/content_2082821.htm"
+        },
+        {
+          "title": "美PMI低于预期，制造业承压",
+          "content_preview": "已阻断\n\n很抱歉，由于您访问的URL有可能对网站造成安全威胁，您的访问被阻断\n\n如果您是正常访问，请联系该业务系统管理员加白或其他方法处理\n\n您的请求ID是： 781bad7217729077232762950e00a9\n\n\n请从以下角度进行分析:\n1. 核心逻辑和传导链条\n2. 市场情绪和定价状态\n3. 价格预测和投资建议\n4. 风险提示",
+          "source": "www.zhitongcaijing.com",
+          "publish_time": "",
+          "url": "https://www.zhitongcaijing.com/content/detail/1325031.html"
+        },
+        {
+          "title": "中海油股息低估值双驱动，技术位临近52周顶",
+          "content_preview": "#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu",
+          "source": "xueqiu.com",
+          "publish_time": "",
+          "url": "https://xueqiu.com/5001542130/363596321"
+        }
+      ],
+      "evidence_text": "[观点 10] 上游资源定价将因‘供应安全’逻辑重估\n  来源 1：阿曼油轮遭袭，航运油运板块短期风险重估\n  链接：https://paper.cnstock.com/html/2025-06/19/content_2082821.htm\n  摘要：地缘风险影响加剧 油运价格或将上行|上海证券报\n\n  来源 2：美PMI低于预期，制造业承压\n  链接：https://www.zhitongcaijing.com/content/detail/1325031.html\n  摘要：已阻断\n\n很抱歉，由于您访问的URL有可能对网站造成安全威胁，您的访问被阻断\n\n如果您是正常访问，请联系该业务系统管理员加白或其他方法处理\n\n您的请求ID是： 781bad7217729077232762950e00a9\n\n\n请从以下角度进行分析:\n1. 核心逻辑和传导链条\n2. 市场情绪和定价状态\n3. 价格预测和投资建议\n4. 风险提示\n\n  来源 3：中海油股息低估值双驱动，技术位临近52周顶\n  链接：https://xueqiu.com/5001542130/363596321\n  摘要：#### 中国海油 (600938) 投资分析：低估值高股息的能源龙头，穿越周期的价值之选\n\n#### 一、财务表现：高盈利韧性，成本优势凸显\n\n**2025 年三季报核心数据**：\n\n营收：3276.4 亿元，同比 - 13.8%；归母净利润：1019.7 亿元，同比 - 12.6% **今日头条**\n\n毛利率：49.8%（同比 + 0.7pct），净利率：31.1%（行业领先），ROE：年化 25.3%\n\n油气净产量：5.78 亿桶油当量，同比 + 6.7%（增速行业第一）**今日头条**\n\n桶油主要成本：27.35 美元 / 桶，同比 - 2.8%，远低于[中石油](https://xu\n"
+    }
+  ]
+}

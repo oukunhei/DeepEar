@@ -1,4 +1,7 @@
 import os
+import sys
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..')))
 import hashlib
 import json
 import re
@@ -11,13 +14,34 @@ from agno.tools.baidusearch import BaiduSearchTools
 from agno.agent import Agent
 from loguru import logger
 from datetime import datetime
-from utils.database_manager import DatabaseManager
-from utils.content_extractor import ContentExtractor
-from utils.llm.factory import get_model
-from utils.hybrid_search import LocalNewsSearch
+from src.utils.database_manager import DatabaseManager
+from src.utils.content_extractor import ContentExtractor
+from src.utils.llm.factory import get_model
+from src.utils.hybrid_search import LocalNewsSearch
+
+
+def _parse_env_int(name: str, default: int) -> int:
+    """Parse integer env vars defensively, tolerating quotes and inline comments."""
+    raw_value = os.getenv(name)
+    if raw_value is None:
+        return default
+
+    cleaned = raw_value.strip()
+    if "#" in cleaned:
+        cleaned = cleaned.split("#", 1)[0].strip()
+    cleaned = cleaned.strip("\"'").strip()
+
+    try:
+        return int(cleaned)
+    except (TypeError, ValueError):
+        logger.warning(
+            f"Invalid integer value for {name}: {raw_value!r}. Falling back to {default}."
+        )
+        return default
+
 
 # 默认搜索缓存 TTL（秒），可通过环境变量覆盖
-DEFAULT_SEARCH_TTL = int(os.getenv("SEARCH_CACHE_TTL", "3600"))  # 默认 1 小时
+DEFAULT_SEARCH_TTL = _parse_env_int("SEARCH_CACHE_TTL", 3600)  # 默认 1 小时
 
 
 class JinaSearchEngine:
